@@ -365,14 +365,13 @@ def run_analysis(mulai_analisis, **kwargs):
             '#FF00FF',  # Magenta
             '#FF1493',  # Deep pink
             '#FF0080',  # Hot pink
-
             '#FF8000',  # Orange
             '#FFD700',  # Gold
             '#FFFF00',  # Yellow
             '#ADFF2F',  # Green yellow
             '#00FF00',  # Lime
             '#00CC66',  # Green
-            '#FF0000',  # Red
+            '#FF0000',  # Red.
         ])
         cmapfa = blue_red(np.linspace(0, 1, 32))
         cmapfa[0] = [1, 1, 1, 1]

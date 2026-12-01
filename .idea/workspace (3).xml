@@ -1,0 +1,1228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="26d20978-3a03-4c76-b879-2d79a33d9fd7" name="Changes" comment="perbaikan state update konversi ke string" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <excluded-from-favorite>
+      <branch-storage>
+        <map>
+          <entry type="LOCAL">
+            <value>
+              <list>
+                <branch-info repo="$PROJECT_DIR$" source="master" />
+              </list>
+            </value>
+          </entry>
+        </map>
+      </branch-storage>
+    </excluded-from-favorite>
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="agung &lt;agung.tarecha@gmail.com&gt;" />
+      </list>
+    </option>
+    <option name="PUSH_AUTO_UPDATE" value="true" />
+    <option name="PUSH_TAGS">
+      <GitPushTagMode>
+        <option name="argument" value="--tags" />
+        <option name="title" value="All" />
+      </GitPushTagMode>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {}
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/tarecha/GeoCatch3D&quot;,
+    &quot;accountId&quot;: &quot;06172b4c-6763-43c3-9608-f0f78586e205&quot;
+  },
+  &quot;recentNewPullRequestHead&quot;: {
+    &quot;server&quot;: {
+      &quot;useHttp&quot;: false,
+      &quot;host&quot;: &quot;github.com&quot;,
+      &quot;port&quot;: null,
+      &quot;suffix&quot;: null
+    },
+    &quot;owner&quot;: &quot;tarecha&quot;,
+    &quot;repository&quot;: &quot;GeoCatch3D&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/.venv/Lib/site-packages/numpy/conftest.py" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/.venv/Lib/site-packages/pyvista/core/utilities/points.py" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2uZHqly7oARr45IL5z0iDRfW6Bi" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <OptionsSetting value="false" id="Update" />
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Notification.DisplayName-DoNotAsk-Vcs Important Messages&quot;: &quot;VCS important messages&quot;,
+    &quot;Notification.DoNotAsk-Vcs Important Messages&quot;: &quot;true&quot;,
+    &quot;Python.__main__.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ambilgambarsatelit.executor&quot;: &quot;Run&quot;,
+    &quot;Python.analisis.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bacacurahhujan.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bacacurahhujan2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bacacurahhujan3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bacacurahhujan4.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bacacurahhujangabungfile.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bfs10.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bfs10a.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bfs11.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bfs2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bfs3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bfs4.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bfs5.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bfs6.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bfs6a.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bfs7.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bfs8.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bfs9.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bfs9_jarakoutlet.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bola.executor&quot;: &quot;Run&quot;,
+    &quot;Python.cnn.executor&quot;: &quot;Run&quot;,
+    &quot;Python.coba.executor&quot;: &quot;Run&quot;,
+    &quot;Python.cobates.executor&quot;: &quot;Run&quot;,
+    &quot;Python.config.executor&quot;: &quot;Run&quot;,
+    &quot;Python.convertifkepnggambar.executor&quot;: &quot;Run&quot;,
+    &quot;Python.curahhujan.executor&quot;: &quot;Run&quot;,
+    &quot;Python.demnas.executor&quot;: &quot;Run&quot;,
+    &quot;Python.distibusigumbel.executor&quot;: &quot;Run&quot;,
+    &quot;Python.fileHandler.executor&quot;: &quot;Run&quot;,
+    &quot;Python.generateFile.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.generatePolygonLimas.executor&quot;: &quot;Run&quot;,
+    &quot;Python.generatefile.executor&quot;: &quot;Run&quot;,
+    &quot;Python.grafikperkembanganrendah.executor&quot;: &quot;Run&quot;,
+    &quot;Python.interpolasiLinier.executor&quot;: &quot;Run&quot;,
+    &quot;Python.konverter.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lakeregion.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main4.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main5.executor&quot;: &quot;Run&quot;,
+    &quot;Python.mainVUEv2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.mainVUEv3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.maintrame.executor&quot;: &quot;Run&quot;,
+    &quot;Python.maintrame2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.maintrame2ver70.executor&quot;: &quot;Run&quot;,
+    &quot;Python.maintrame2ver71.executor&quot;: &quot;Run&quot;,
+    &quot;Python.maintrame2ver73.executor&quot;: &quot;Run&quot;,
+    &quot;Python.maintrame2ver76.executor&quot;: &quot;Run&quot;,
+    &quot;Python.maintrame2ver77.executor&quot;: &quot;Run&quot;,
+    &quot;Python.maintrame2ver78.executor&quot;: &quot;Run&quot;,
+    &quot;Python.maintrame2ver79.executor&quot;: &quot;Run&quot;,
+    &quot;Python.maintrame2ver83.executor&quot;: &quot;Run&quot;,
+    &quot;Python.maintrame2ver92.executor&quot;: &quot;Run&quot;,
+    &quot;Python.maintrame2ver94.executor&quot;: &quot;Run&quot;,
+    &quot;Python.maintrame2ver96.executor&quot;: &quot;Run&quot;,
+    &quot;Python.mapping.executor&quot;: &quot;Run&quot;,
+    &quot;Python.mononobe.executor&quot;: &quot;Run&quot;,
+    &quot;Python.pilih.executor&quot;: &quot;Run&quot;,
+    &quot;Python.plotter.executor&quot;: &quot;Run&quot;,
+    &quot;Python.rationalmethod.executor&quot;: &quot;Run&quot;,
+    &quot;Python.run trame launcher .executor&quot;: &quot;Run&quot;,
+    &quot;Python.srtm.executor&quot;: &quot;Run&quot;,
+    &quot;Python.testrame.executor&quot;: &quot;Run&quot;,
+    &quot;Python.tifkepng.executor&quot;: &quot;Run&quot;,
+    &quot;Python.untitled2 (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.untitled2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.untukshowfiletif.executor&quot;: &quot;Run&quot;,
+    &quot;Python.visualCallBack.executor&quot;: &quot;Run&quot;,
+    &quot;Python.visualCallBackTrame.executor&quot;: &quot;Run&quot;,
+    &quot;Python.visualcallback.executor&quot;: &quot;Run&quot;,
+    &quot;Python.visualisasipointer.executor&quot;: &quot;Run&quot;,
+    &quot;Python.watershed.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Agung/penelitian/programtesis&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\Agung\penelitian\programtesis" />
+      <recent name="D:\Agung\penelitian\programtesis\lain-lain" />
+      <recent name="D:\Agung\penelitian\programtesis\modul" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Agung\penelitian\programtesis\lain-lain" />
+      <recent name="D:\Agung\penelitian\programtesis" />
+      <recent name="D:\Agung\penelitian\programtesis\modul" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <module name="programtesis" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.13 (programtesis)" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <module name="programtesis" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.13 (programtesis)" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <module name="programtesis" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.13 (programtesis)" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-PY-243.26053.29" />
+        <option value="bundled-python-sdk-b1dbf8ef85a6-4df51de95216-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-243.26053.29" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="SvnConfiguration">
+    <configuration>C:\Users\agung\AppData\Roaming\Subversion</configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="26d20978-3a03-4c76-b879-2d79a33d9fd7" name="Changes" comment="" />
+      <created>1742449369950</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1742449369950</updated>
+      <workItem from="1742449370913" duration="8511000" />
+      <workItem from="1742651969346" duration="6234000" />
+      <workItem from="1742870074018" duration="861000" />
+      <workItem from="1742871078341" duration="9972000" />
+      <workItem from="1743062500822" duration="3863000" />
+      <workItem from="1743269803225" duration="755000" />
+      <workItem from="1743480887622" duration="903000" />
+      <workItem from="1743482190035" duration="36000" />
+      <workItem from="1743482262868" duration="626000" />
+      <workItem from="1743484072513" duration="537000" />
+      <workItem from="1743484870960" duration="21637000" />
+      <workItem from="1743550583861" duration="403000" />
+      <workItem from="1743551269993" duration="375000" />
+      <workItem from="1743551838339" duration="3390000" />
+      <workItem from="1743596678126" duration="7707000" />
+      <workItem from="1743653551901" duration="13146000" />
+      <workItem from="1743701134116" duration="1190000" />
+      <workItem from="1743781704506" duration="7997000" />
+      <workItem from="1743864636217" duration="9132000" />
+      <workItem from="1743959969291" duration="282000" />
+      <workItem from="1744163436971" duration="2697000" />
+      <workItem from="1744178208839" duration="11707000" />
+      <workItem from="1744266368468" duration="4873000" />
+      <workItem from="1744298820470" duration="478000" />
+      <workItem from="1744299439739" duration="1062000" />
+      <workItem from="1744327602905" duration="2296000" />
+      <workItem from="1744343156515" duration="21340000" />
+      <workItem from="1744587508115" duration="6315000" />
+      <workItem from="1744613183008" duration="902000" />
+      <workItem from="1744614147637" duration="2216000" />
+      <workItem from="1744690681051" duration="3393000" />
+      <workItem from="1744723384488" duration="162000" />
+      <workItem from="1744723609009" duration="3966000" />
+      <workItem from="1744762077917" duration="484000" />
+      <workItem from="1744762842429" duration="15327000" />
+      <workItem from="1744799790565" duration="7243000" />
+      <workItem from="1744812059637" duration="5559000" />
+      <workItem from="1744870817313" duration="4371000" />
+      <workItem from="1744919675037" duration="2368000" />
+      <workItem from="1744955690665" duration="14484000" />
+      <workItem from="1745056505071" duration="2303000" />
+      <workItem from="1745109781221" duration="12520000" />
+      <workItem from="1746427852168" duration="645000" />
+      <workItem from="1746498448013" duration="133000" />
+      <workItem from="1746959002117" duration="1642000" />
+      <workItem from="1747042454212" duration="3260000" />
+      <workItem from="1747089496103" duration="666000" />
+      <workItem from="1747090458083" duration="77000" />
+      <workItem from="1747188633817" duration="1002000" />
+      <workItem from="1747207008729" duration="8229000" />
+      <workItem from="1747227714238" duration="15632000" />
+      <workItem from="1747576251587" duration="4099000" />
+      <workItem from="1747639762745" duration="1982000" />
+      <workItem from="1747662219497" duration="91000" />
+      <workItem from="1748399329018" duration="1143000" />
+      <workItem from="1748648369288" duration="1686000" />
+      <workItem from="1748672724119" duration="6562000" />
+      <workItem from="1748764249930" duration="3055000" />
+      <workItem from="1748781295423" duration="3261000" />
+      <workItem from="1748845528028" duration="3452000" />
+      <workItem from="1748914730346" duration="5960000" />
+      <workItem from="1748965521417" duration="717000" />
+      <workItem from="1749219341377" duration="1265000" />
+      <workItem from="1749473854698" duration="6146000" />
+      <workItem from="1749516976821" duration="20000" />
+      <workItem from="1749525636905" duration="625000" />
+      <workItem from="1749609246365" duration="1868000" />
+      <workItem from="1749618152917" duration="2760000" />
+      <workItem from="1749638888392" duration="624000" />
+      <workItem from="1749780274485" duration="18140000" />
+      <workItem from="1750311756006" duration="2071000" />
+      <workItem from="1750385823049" duration="1799000" />
+      <workItem from="1750434144500" duration="2821000" />
+      <workItem from="1750452788892" duration="58000" />
+      <workItem from="1750452861883" duration="1262000" />
+      <workItem from="1750751468282" duration="8983000" />
+      <workItem from="1750815924589" duration="4806000" />
+      <workItem from="1750843167127" duration="5571000" />
+      <workItem from="1751077311956" duration="15985000" />
+      <workItem from="1751433041100" duration="44550000" />
+      <workItem from="1752028081798" duration="2226000" />
+      <workItem from="1752030592796" duration="233800000" />
+      <workItem from="1753157700067" duration="1531000" />
+      <workItem from="1753193664142" duration="9453000" />
+      <workItem from="1753295105519" duration="1123000" />
+      <workItem from="1753326223220" duration="22140000" />
+      <workItem from="1753615178848" duration="7107000" />
+      <workItem from="1754008030064" duration="3774000" />
+      <workItem from="1754132680149" duration="1002000" />
+      <workItem from="1754801827362" duration="3731000" />
+      <workItem from="1755104250090" duration="1248000" />
+      <workItem from="1755576637411" duration="734000" />
+      <workItem from="1755861777656" duration="2329000" />
+      <workItem from="1756335634034" duration="853000" />
+      <workItem from="1758073040863" duration="1280000" />
+      <workItem from="1758211588046" duration="5187000" />
+      <workItem from="1758688156305" duration="830000" />
+      <workItem from="1758773707245" duration="759000" />
+      <workItem from="1758787950789" duration="979000" />
+      <workItem from="1758819295440" duration="1406000" />
+      <workItem from="1758972738381" duration="811000" />
+      <workItem from="1759237925261" duration="8018000" />
+      <workItem from="1760185650873" duration="614000" />
+      <workItem from="1760494169663" duration="20331000" />
+      <workItem from="1760541345600" duration="3013000" />
+      <workItem from="1760945400029" duration="19591000" />
+      <workItem from="1761173348443" duration="34236000" />
+      <workItem from="1761412414981" duration="7511000" />
+      <workItem from="1761564437321" duration="3161000" />
+      <workItem from="1761663232685" duration="12899000" />
+      <workItem from="1762313945085" duration="975000" />
+      <workItem from="1762347880947" duration="27233000" />
+      <workItem from="1762768803488" duration="7316000" />
+      <workItem from="1763196297908" duration="2934000" />
+      <workItem from="1763471275260" duration="413000" />
+      <workItem from="1763725471838" duration="2507000" />
+      <workItem from="1764517246082" duration="63000" />
+      <workItem from="1768824226832" duration="3760000" />
+      <workItem from="1769307747981" duration="2121000" />
+      <workItem from="1769350536733" duration="8155000" />
+      <workItem from="1769434034277" duration="9811000" />
+      <workItem from="1769649351003" duration="7273000" />
+      <workItem from="1769788760618" duration="3267000" />
+      <workItem from="1769947917487" duration="9791000" />
+      <workItem from="1771055318832" duration="1174000" />
+      <workItem from="1771078177074" duration="1327000" />
+      <workItem from="1771933606544" duration="1595000" />
+      <workItem from="1772185764147" duration="939000" />
+      <workItem from="1772543415749" duration="1983000" />
+      <workItem from="1772626633280" duration="651000" />
+      <workItem from="1773099296419" duration="7223000" />
+      <workItem from="1775568001542" duration="1266000" />
+      <workItem from="1775667889478" duration="12218000" />
+      <workItem from="1776127957703" duration="994000" />
+      <workItem from="1776134555432" duration="4799000" />
+      <workItem from="1776357628846" duration="38534000" />
+      <workItem from="1776927367769" duration="1130000" />
+      <workItem from="1777032232306" duration="22826000" />
+      <workItem from="1777257612413" duration="4317000" />
+      <workItem from="1777614862178" duration="4524000" />
+      <workItem from="1777664571820" duration="6273000" />
+      <workItem from="1778635210183" duration="18841000" />
+      <workItem from="1778684477667" duration="669000" />
+      <workItem from="1778695714263" duration="8686000" />
+      <workItem from="1778842419885" duration="374000" />
+      <workItem from="1778846316513" duration="9480000" />
+      <workItem from="1778856822260" duration="494000" />
+      <workItem from="1778904747570" duration="6440000" />
+      <workItem from="1778941897038" duration="1648000" />
+      <workItem from="1779100967354" duration="3802000" />
+      <workItem from="1779111888069" duration="1632000" />
+      <workItem from="1779116089803" duration="523000" />
+      <workItem from="1779149875778" duration="5859000" />
+      <workItem from="1779182715559" duration="2814000" />
+      <workItem from="1779186064923" duration="10491000" />
+      <workItem from="1779432488411" duration="3724000" />
+      <workItem from="1779455149510" duration="4528000" />
+      <workItem from="1779531621279" duration="2968000" />
+      <workItem from="1779596160141" duration="2587000" />
+      <workItem from="1779599387390" duration="4832000" />
+      <workItem from="1779620595409" duration="1340000" />
+      <workItem from="1780078813654" duration="6972000" />
+      <workItem from="1780119775486" duration="5180000" />
+      <workItem from="1780127484625" duration="1754000" />
+      <workItem from="1780136058934" duration="2578000" />
+      <workItem from="1780138881890" duration="185000" />
+      <workItem from="1780152471502" duration="2645000" />
+      <workItem from="1780180249932" duration="1618000" />
+      <workItem from="1780193608693" duration="167000" />
+      <workItem from="1780196753773" duration="484000" />
+      <workItem from="1780220086293" duration="139000" />
+      <workItem from="1780221240136" duration="393000" />
+      <workItem from="1780234457422" duration="744000" />
+      <workItem from="1780357478344" duration="3732000" />
+      <workItem from="1780398862351" duration="1781000" />
+      <workItem from="1780420612654" duration="1784000" />
+      <workItem from="1780674255379" duration="191000" />
+      <workItem from="1782822790911" duration="51000" />
+      <workItem from="1783391372524" duration="3380000" />
+      <workItem from="1783394805451" duration="1707000" />
+      <workItem from="1783404125648" duration="742000" />
+      <workItem from="1783404978294" duration="188000" />
+      <workItem from="1783474796072" duration="1234000" />
+      <workItem from="1783956661806" duration="909000" />
+      <workItem from="1784128123911" duration="4799000" />
+      <workItem from="1784166044861" duration="305000" />
+      <workItem from="1784167928930" duration="1217000" />
+      <workItem from="1784220210739" duration="1834000" />
+      <workItem from="1784222293087" duration="1588000" />
+      <workItem from="1784301544216" duration="609000" />
+      <workItem from="1784349466247" duration="16225000" />
+      <workItem from="1784451341253" duration="596000" />
+      <workItem from="1784452009001" duration="1584000" />
+      <workItem from="1784486447424" duration="637000" />
+      <workItem from="1784864544051" duration="780000" />
+      <workItem from="1785549589564" duration="659000" />
+      <workItem from="1785550830855" duration="1377000" />
+      <workItem from="1786196318423" duration="1286000" />
+      <workItem from="1786206443331" duration="346000" />
+      <workItem from="1786206934790" duration="407000" />
+      <workItem from="1786208271306" duration="299000" />
+      <workItem from="1786208688766" duration="517000" />
+      <workItem from="1786209275468" duration="848000" />
+      <workItem from="1786210165411" duration="1152000" />
+      <workItem from="1786238250952" duration="1047000" />
+      <workItem from="1786239417251" duration="1691000" />
+      <workItem from="1786241671869" duration="123000" />
+      <workItem from="1786253750239" duration="1742000" />
+      <workItem from="1786256110743" duration="852000" />
+      <workItem from="1786257177797" duration="87000" />
+      <workItem from="1786272650620" duration="76000" />
+      <workItem from="1786356797321" duration="1795000" />
+      <workItem from="1786447566699" duration="217000" />
+      <workItem from="1786543077248" duration="1299000" />
+      <workItem from="1787236120480" duration="795000" />
+      <workItem from="1789566496251" duration="2869000" />
+    </task>
+    <task id="LOCAL-00031" summary="baca file dari ram. improvemen. &#10;dan sebelum dirapikan">
+      <option name="closed" value="true" />
+      <created>1780121264542</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1780121264542</updated>
+    </task>
+    <task id="LOCAL-00032" summary="baca file dari ram. improvemen. &#10;dan sebelum dirapikan">
+      <option name="closed" value="true" />
+      <created>1780123254263</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1780123254263</updated>
+    </task>
+    <task id="LOCAL-00033" summary="perbaikan animasi render.">
+      <option name="closed" value="true" />
+      <created>1780128610933</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1780128610933</updated>
+    </task>
+    <task id="LOCAL-00034" summary="perbaikan animasi render.&#10;ada pesan sudah oke">
+      <option name="closed" value="true" />
+      <created>1780129263989</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1780129263989</updated>
+    </task>
+    <task id="LOCAL-00035" summary="render moode remote">
+      <option name="closed" value="true" />
+      <created>1780137356371</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1780137356371</updated>
+    </task>
+    <task id="LOCAL-00036" summary="perbaikan vairabel">
+      <option name="closed" value="true" />
+      <created>1780155086108</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1780155086108</updated>
+    </task>
+    <task id="LOCAL-00037" summary="perbaikan validasi radius">
+      <option name="closed" value="true" />
+      <created>1780362764445</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1780362764445</updated>
+    </task>
+    <task id="LOCAL-00038" summary="perbaikan koma ,. di inputan di seragamkan .">
+      <option name="closed" value="true" />
+      <created>1780422347917</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1780422347917</updated>
+    </task>
+    <task id="LOCAL-00039" summary="perbaikan buka browser dan demo mode di config">
+      <option name="closed" value="true" />
+      <created>1783393703985</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1783393703985</updated>
+    </task>
+    <task id="LOCAL-00040" summary="perbaikan buka browser dan demo mode di config">
+      <option name="closed" value="true" />
+      <created>1783393755096</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1783393755096</updated>
+    </task>
+    <task id="LOCAL-00041" summary="perbaikan buka browser dan demo mode di config">
+      <option name="closed" value="true" />
+      <created>1783393798058</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1783393798058</updated>
+    </task>
+    <task id="LOCAL-00042" summary="perbaikan buka browser dan demo mode di config">
+      <option name="closed" value="true" />
+      <created>1783393845260</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1783393845260</updated>
+    </task>
+    <task id="LOCAL-00043" summary="perbaikan buka browser dan demo mode di config">
+      <option name="closed" value="true" />
+      <created>1783393948853</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1783393948853</updated>
+    </task>
+    <task id="LOCAL-00044" summary="perbaikan buka browser dan demo mode di config">
+      <option name="closed" value="true" />
+      <created>1783393992996</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1783393992996</updated>
+    </task>
+    <task id="LOCAL-00045" summary="perbaikan buka browser dan demo mode di config">
+      <option name="closed" value="true" />
+      <created>1783394076201</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1783394076201</updated>
+    </task>
+    <task id="LOCAL-00046" summary="perbaikan buka browser dan demo mode di config">
+      <option name="closed" value="true" />
+      <created>1783394584358</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1783394584358</updated>
+    </task>
+    <task id="LOCAL-00047" summary="perbaikan buka browser dan demo mode di config">
+      <option name="closed" value="true" />
+      <created>1783394650692</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1783394650692</updated>
+    </task>
+    <task id="LOCAL-00048" summary="perbaikan buka browser dan demo mode di config">
+      <option name="closed" value="true" />
+      <created>1783394697040</created>
+      <option name="number" value="00048" />
+      <option name="presentableId" value="LOCAL-00048" />
+      <option name="project" value="LOCAL" />
+      <updated>1783394697040</updated>
+    </task>
+    <task id="LOCAL-00049" summary="perbaikan buka browser dan demo mode di config">
+      <option name="closed" value="true" />
+      <created>1783394862540</created>
+      <option name="number" value="00049" />
+      <option name="presentableId" value="LOCAL-00049" />
+      <option name="project" value="LOCAL" />
+      <updated>1783394862540</updated>
+    </task>
+    <task id="LOCAL-00050" summary="perbaikan buka browser dan demo mode di config">
+      <option name="closed" value="true" />
+      <created>1783394944885</created>
+      <option name="number" value="00050" />
+      <option name="presentableId" value="LOCAL-00050" />
+      <option name="project" value="LOCAL" />
+      <updated>1783394944885</updated>
+    </task>
+    <task id="LOCAL-00051" summary="perbaikan buka browser dan demo mode di config">
+      <option name="closed" value="true" />
+      <created>1783395150490</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1783395150490</updated>
+    </task>
+    <task id="LOCAL-00052" summary="perbaikan buka browser dan demo mode di config">
+      <option name="closed" value="true" />
+      <created>1783395375000</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1783395375000</updated>
+    </task>
+    <task id="LOCAL-00053" summary="perbaikan buka browser dan demo mode di config">
+      <option name="closed" value="true" />
+      <created>1783395427729</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1783395427729</updated>
+    </task>
+    <task id="LOCAL-00054" summary="perbaikan buka browser dan demo mode di config">
+      <option name="closed" value="true" />
+      <created>1783395982967</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1783395982967</updated>
+    </task>
+    <task id="LOCAL-00055" summary="single update">
+      <option name="closed" value="true" />
+      <created>1783396045536</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1783396045536</updated>
+    </task>
+    <task id="LOCAL-00056" summary="single update">
+      <option name="closed" value="true" />
+      <created>1783396468598</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1783396468598</updated>
+    </task>
+    <task id="LOCAL-00057" summary="update vue 3 dihilangkan komennya">
+      <option name="closed" value="true" />
+      <created>1783404212382</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1783404212382</updated>
+    </task>
+    <task id="LOCAL-00058" summary="hilangkan print baris error">
+      <option name="closed" value="true" />
+      <created>1783404628258</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1783404628258</updated>
+    </task>
+    <task id="LOCAL-00059" summary="set config demo mode false">
+      <option name="closed" value="true" />
+      <created>1784003236021</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1784003236021</updated>
+    </task>
+    <task id="LOCAL-00060" summary="perbaikan pointer dikasi cone warna random">
+      <option name="closed" value="true" />
+      <created>1784132861805</created>
+      <option name="number" value="00060" />
+      <option name="presentableId" value="LOCAL-00060" />
+      <option name="project" value="LOCAL" />
+      <updated>1784132861805</updated>
+    </task>
+    <task id="LOCAL-00061" summary="perbaikan pointer dikasi cone warna random">
+      <option name="closed" value="true" />
+      <created>1784222041450</created>
+      <option name="number" value="00061" />
+      <option name="presentableId" value="LOCAL-00061" />
+      <option name="project" value="LOCAL" />
+      <updated>1784222041450</updated>
+    </task>
+    <task id="LOCAL-00062" summary="perbaikan agar text field latitude longitude bisa di paste pakai control + V">
+      <option name="closed" value="true" />
+      <created>1784251487735</created>
+      <option name="number" value="00062" />
+      <option name="presentableId" value="LOCAL-00062" />
+      <option name="project" value="LOCAL" />
+      <updated>1784251487737</updated>
+    </task>
+    <task id="LOCAL-00063" summary="perbaikan agar text field latitude longitude bisa di paste pakai control + V">
+      <option name="closed" value="true" />
+      <created>1784349521749</created>
+      <option name="number" value="00063" />
+      <option name="presentableId" value="LOCAL-00063" />
+      <option name="project" value="LOCAL" />
+      <updated>1784349521749</updated>
+    </task>
+    <task id="LOCAL-00064" summary="tambahan print jarak aliran utama di console">
+      <option name="closed" value="true" />
+      <created>1784451249700</created>
+      <option name="number" value="00064" />
+      <option name="presentableId" value="LOCAL-00064" />
+      <option name="project" value="LOCAL" />
+      <updated>1784451249700</updated>
+    </task>
+    <task id="LOCAL-00065" summary="tambahan print jarak aliran utama di console">
+      <option name="closed" value="true" />
+      <created>1784453832161</created>
+      <option name="number" value="00065" />
+      <option name="presentableId" value="LOCAL-00065" />
+      <option name="project" value="LOCAL" />
+      <updated>1784453832161</updated>
+    </task>
+    <task id="LOCAL-00066" summary="tambahan start program bat">
+      <option name="closed" value="true" />
+      <created>1786196442200</created>
+      <option name="number" value="00066" />
+      <option name="presentableId" value="LOCAL-00066" />
+      <option name="project" value="LOCAL" />
+      <updated>1786196442204</updated>
+    </task>
+    <task id="LOCAL-00067" summary="tambahan start program bat">
+      <option name="closed" value="true" />
+      <created>1786210357203</created>
+      <option name="number" value="00067" />
+      <option name="presentableId" value="LOCAL-00067" />
+      <option name="project" value="LOCAL" />
+      <updated>1786210357203</updated>
+    </task>
+    <task id="LOCAL-00068" summary="tambahan start program bat">
+      <option name="closed" value="true" />
+      <created>1786210447024</created>
+      <option name="number" value="00068" />
+      <option name="presentableId" value="LOCAL-00068" />
+      <option name="project" value="LOCAL" />
+      <updated>1786210447026</updated>
+    </task>
+    <task id="LOCAL-00069" summary="tutorial penggunaan">
+      <option name="closed" value="true" />
+      <created>1786210603467</created>
+      <option name="number" value="00069" />
+      <option name="presentableId" value="LOCAL-00069" />
+      <option name="project" value="LOCAL" />
+      <updated>1786210603467</updated>
+    </task>
+    <task id="LOCAL-00070" summary="update akses IP nya dan library psutil">
+      <option name="closed" value="true" />
+      <created>1786240541361</created>
+      <option name="number" value="00070" />
+      <option name="presentableId" value="LOCAL-00070" />
+      <option name="project" value="LOCAL" />
+      <updated>1786240541361</updated>
+    </task>
+    <task id="LOCAL-00071" summary="cfg buka browser diperbaiki">
+      <option name="closed" value="true" />
+      <created>1786254111335</created>
+      <option name="number" value="00071" />
+      <option name="presentableId" value="LOCAL-00071" />
+      <option name="project" value="LOCAL" />
+      <updated>1786254111335</updated>
+    </task>
+    <task id="LOCAL-00072" summary="cfg buka browser diperbaiki">
+      <option name="closed" value="true" />
+      <created>1786255457586</created>
+      <option name="number" value="00072" />
+      <option name="presentableId" value="LOCAL-00072" />
+      <option name="project" value="LOCAL" />
+      <updated>1786255457593</updated>
+    </task>
+    <task id="LOCAL-00073" summary="cfg buka browser diperbaiki">
+      <option name="closed" value="true" />
+      <created>1786256895018</created>
+      <option name="number" value="00073" />
+      <option name="presentableId" value="LOCAL-00073" />
+      <option name="project" value="LOCAL" />
+      <updated>1786256895026</updated>
+    </task>
+    <task id="LOCAL-00074" summary="garbage coolection untuk bersihkan memoryu">
+      <option name="closed" value="true" />
+      <created>1786357103724</created>
+      <option name="number" value="00074" />
+      <option name="presentableId" value="LOCAL-00074" />
+      <option name="project" value="LOCAL" />
+      <updated>1786357103724</updated>
+    </task>
+    <task id="LOCAL-00075" summary="logging program">
+      <option name="closed" value="true" />
+      <created>1786447720198</created>
+      <option name="number" value="00075" />
+      <option name="presentableId" value="LOCAL-00075" />
+      <option name="project" value="LOCAL" />
+      <updated>1786447720206</updated>
+    </task>
+    <task id="LOCAL-00076" summary="update bug estimasi di varibel sheet B1 ada spasi jadi tidak terudpate">
+      <option name="closed" value="true" />
+      <created>1786544301971</created>
+      <option name="number" value="00076" />
+      <option name="presentableId" value="LOCAL-00076" />
+      <option name="project" value="LOCAL" />
+      <updated>1786544301971</updated>
+    </task>
+    <task id="LOCAL-00077" summary="perbaikan abs() pada delta elevasi hulu hilir dan pointer midpoint">
+      <option name="closed" value="true" />
+      <created>1787236857284</created>
+      <option name="number" value="00077" />
+      <option name="presentableId" value="LOCAL-00077" />
+      <option name="project" value="LOCAL" />
+      <updated>1787236857284</updated>
+    </task>
+    <task id="LOCAL-00078" summary="perbaikan abs() pada delta elevasi hulu hilir dan pointer midpoint">
+      <option name="closed" value="true" />
+      <created>1789567962900</created>
+      <option name="number" value="00078" />
+      <option name="presentableId" value="LOCAL-00078" />
+      <option name="project" value="LOCAL" />
+      <updated>1789567962900</updated>
+    </task>
+    <task id="LOCAL-00079" summary="perbaikan state update konversi ke string">
+      <option name="closed" value="true" />
+      <created>1789568779058</created>
+      <option name="number" value="00079" />
+      <option name="presentableId" value="LOCAL-00079" />
+      <option name="project" value="LOCAL" />
+      <updated>1789568779058</updated>
+    </task>
+    <option name="localTasksCounter" value="80" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName="*.bat" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="RECENT_FILTERS">
+      <map>
+        <entry key="Branch">
+          <value>
+            <list>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="HEAD" />
+                </option>
+              </RecentGroup>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="main" />
+                </option>
+              </RecentGroup>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="origin/main" />
+                </option>
+              </RecentGroup>
+            </list>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="perbaikan try di def run analysis. &#10;dan mainvuev3 jadi 1 satunya yang dipakai. v2 dipindah ke lain lain" />
+    <MESSAGE value="baca file dari ram. improvemen. &#10;dan sebelum dirapikan" />
+    <MESSAGE value="perbaikan animasi render." />
+    <MESSAGE value="perbaikan animasi render.&#10;ada pesan sudah oke" />
+    <MESSAGE value="render moode remote" />
+    <MESSAGE value="perbaikan vairabel" />
+    <MESSAGE value="perbaikan validasi radius" />
+    <MESSAGE value="perbaikan koma ,. di inputan di seragamkan ." />
+    <MESSAGE value="perbaikan buka browser dan demo mode di config" />
+    <MESSAGE value="single update" />
+    <MESSAGE value="update vue 3 dihilangkan komennya" />
+    <MESSAGE value="hilangkan print baris error" />
+    <MESSAGE value="set config demo mode false" />
+    <MESSAGE value="perbaikan pointer dikasi cone warna random" />
+    <MESSAGE value="perbaikan agar text field latitude longitude bisa di paste pakai control + V" />
+    <MESSAGE value="tambahan print jarak aliran utama di console" />
+    <MESSAGE value="tambahan start program bat" />
+    <MESSAGE value="tutorial penggunaan" />
+    <MESSAGE value="update akses IP nya dan library psutil" />
+    <MESSAGE value="cfg buka browser diperbaiki" />
+    <MESSAGE value="garbage coolection untuk bersihkan memoryu" />
+    <MESSAGE value="logging program" />
+    <MESSAGE value="update bug estimasi di varibel sheet B1 ada spasi jadi tidak terudpate" />
+    <MESSAGE value="perbaikan abs() pada delta elevasi hulu hilir dan pointer midpoint" />
+    <MESSAGE value="perbaikan state update konversi ke string" />
+    <option name="LAST_COMMIT_MESSAGE" value="perbaikan state update konversi ke string" />
+    <option name="GROUP_MULTIFILE_MERGE_BY_DIRECTORY" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/modul/fileHandler.py</url>
+          <line>40</line>
+          <option name="timeStamp" value="49" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/modul/mapping.py</url>
+          <line>40</line>
+          <option name="timeStamp" value="58" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/modul/mapping.py</url>
+          <line>12</line>
+          <option name="timeStamp" value="78" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/main3.py</url>
+          <line>196</line>
+          <option name="timeStamp" value="84" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/main3.py</url>
+          <line>191</line>
+          <option name="timeStamp" value="85" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/main3.py</url>
+          <line>158</line>
+          <option name="timeStamp" value="91" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/main4.py</url>
+          <line>161</line>
+          <option name="timeStamp" value="94" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/bola.py</url>
+          <option name="timeStamp" value="98" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/bfs2.py</url>
+          <line>115</line>
+          <option name="timeStamp" value="100" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/bfs3.py</url>
+          <line>19</line>
+          <option name="timeStamp" value="101" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/main4.py</url>
+          <line>136</line>
+          <option name="timeStamp" value="102" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/main4.py</url>
+          <line>126</line>
+          <option name="timeStamp" value="103" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/main4.py</url>
+          <line>163</line>
+          <option name="timeStamp" value="104" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/main5.py</url>
+          <line>123</line>
+          <option name="timeStamp" value="111" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/srtm.py</url>
+          <line>14</line>
+          <option name="timeStamp" value="114" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/bfs8.py</url>
+          <line>113</line>
+          <option name="timeStamp" value="118" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/bfs8.py</url>
+          <line>41</line>
+          <option name="timeStamp" value="119" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/bfs9.py</url>
+          <line>137</line>
+          <option name="timeStamp" value="121" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/modul/plotter.py</url>
+          <line>125</line>
+          <option name="timeStamp" value="124" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/bfs9.py</url>
+          <line>118</line>
+          <option name="timeStamp" value="125" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/grafikperkembangantinggi.py</url>
+          <line>55</line>
+          <option name="timeStamp" value="128" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/bfs10a.py</url>
+          <option name="timeStamp" value="129" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/bfs6.py</url>
+          <line>18</line>
+          <option name="timeStamp" value="132" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/modul/rationalmethod.py</url>
+          <line>102</line>
+          <option name="timeStamp" value="140" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/modul/rationalmethod.py</url>
+          <line>209</line>
+          <option name="timeStamp" value="142" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/lakeregion.py</url>
+          <line>48</line>
+          <option name="timeStamp" value="148" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/modul/fileHandler.py</url>
+          <line>66</line>
+          <option name="timeStamp" value="158" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/modul/visualCallBackTrame.py</url>
+          <line>38</line>
+          <option name="timeStamp" value="161" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/modul/analisis.py</url>
+          <line>134</line>
+          <option name="timeStamp" value="163" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/modul/visualCallBackTrame.py</url>
+          <line>36</line>
+          <option name="timeStamp" value="164" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/lain-lain/bfs11.py</url>
+          <option name="timeStamp" value="165" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/modul/pilih.py</url>
+          <line>168</line>
+          <option name="timeStamp" value="166" />
+        </line-breakpoint>
+      </breakpoints>
+      <default-breakpoints>
+        <breakpoint type="python-exception">
+          <properties notifyOnTerminate="true" exception="BaseException">
+            <option name="notifyOnTerminate" value="true" />
+          </properties>
+        </breakpoint>
+      </default-breakpoints>
+    </breakpoint-manager>
+    <watches-manager>
+      <configuration name="PythonConfigurationType">
+        <watch expression="my_raster.configs.south" />
+        <watch expression="unik" />
+      </configuration>
+    </watches-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/programtesis$maintrame2ver92.coverage" NAME="maintrame2ver92 Coverage Results" MODIFIED="1750434961787" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$bfs11.coverage" NAME="bfs11 Coverage Results" MODIFIED="1779151973411" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/lain-lain" />
+    <SUITE FILE_PATH="coverage/programtesis$srtm.coverage" NAME="srtm Coverage Results" MODIFIED="1752247347918" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$untukshowfiletif.coverage" NAME="untukshowfiletif Coverage Results" MODIFIED="1769351040084" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$demnas.coverage" NAME="demnas Coverage Results" MODIFIED="1777616971548" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/lain-lain" />
+    <SUITE FILE_PATH="coverage/programtesis$visualisasipointer.coverage" NAME="visualisasipointer Coverage Results" MODIFIED="1754133014694" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$distibusigumbel.coverage" NAME="distibusigumbel Coverage Results" MODIFIED="1761651818980" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$visualCallBack.coverage" NAME="visualCallBack Coverage Results" MODIFIED="1751835727537" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$maintrame.coverage" NAME="maintrame Coverage Results" MODIFIED="1749621600568" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$maintrame2ver71.coverage" NAME="maintrame2ver71 Coverage Results" MODIFIED="1750435037776" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$cnn.coverage" NAME="cnn Coverage Results" MODIFIED="1743270326667" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$bfs8.coverage" NAME="bfs8 Coverage Results" MODIFIED="1760494906425" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$main5.coverage" NAME="main5 Coverage Results" MODIFIED="1752797105219" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$mapping.coverage" NAME="mapping Coverage Results" MODIFIED="1744587944395" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$testrame.coverage" NAME="testrame Coverage Results" MODIFIED="1749475557896" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$bfs9_jarakoutlet.coverage" NAME="bfs9_jarakoutlet Coverage Results" MODIFIED="1759361544031" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$bfs2.coverage" NAME="bfs2 Coverage Results" MODIFIED="1760495028709" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$maintrame2ver83.coverage" NAME="maintrame2ver83 Coverage Results" MODIFIED="1750435109474" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$mononobe.coverage" NAME="mononobe Coverage Results" MODIFIED="1773144426848" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/lain-lain" />
+    <SUITE FILE_PATH="coverage/programtesis$bfs5.coverage" NAME="bfs5 Coverage Results" MODIFIED="1760495048589" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$main2.coverage" NAME="main2 Coverage Results" MODIFIED="1752344476530" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$maintrame2ver77.coverage" NAME="maintrame2ver77 Coverage Results" MODIFIED="1750435250517" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$fileHandler.coverage" NAME="fileHandler Coverage Results" MODIFIED="1776738745221" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$maintrame2ver70.coverage" NAME="maintrame2ver70 Coverage Results" MODIFIED="1750435023849" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$maintrame2ver76.coverage" NAME="maintrame2ver76 Coverage Results" MODIFIED="1750435270490" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$visualCallBackTrame.coverage" NAME="visualCallBackTrame Coverage Results" MODIFIED="1778852808532" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$analisis.coverage" NAME="analisis Coverage Results" MODIFIED="1775890518303" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$visualcallback.coverage" NAME="visualcallback Coverage Results" MODIFIED="1744240143577" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$bfs6a.coverage" NAME="bfs6a Coverage Results" MODIFIED="1760494957256" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$tifkepng.coverage" NAME="tifkepng Coverage Results" MODIFIED="1777617998409" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/lain-lain" />
+    <SUITE FILE_PATH="coverage/programtesis$maintrame2ver94.coverage" NAME="maintrame2ver94 Coverage Results" MODIFIED="1750434979969" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$main4.coverage" NAME="main4 Coverage Results" MODIFIED="1752794962996" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$bfs7.coverage" NAME="bfs7 Coverage Results" MODIFIED="1759238368863" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$grafikperkembanganrendah.coverage" NAME="grafikperkembanganrendah Coverage Results" MODIFIED="1777702058047" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/lain-lain" />
+    <SUITE FILE_PATH="coverage/programtesis$generatefile.coverage" NAME="generatefile Coverage Results" MODIFIED="1742656217704" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$generateFile.coverage" NAME="generateFile Coverage Results" MODIFIED="1780358794983" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$bfs6.coverage" NAME="bfs6 Coverage Results" MODIFIED="1771934233952" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/lain-lain" />
+    <SUITE FILE_PATH="coverage/programtesis$bfs10a.coverage" NAME="bfs10a Coverage Results" MODIFIED="1777127767547" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/lain-lain" />
+    <SUITE FILE_PATH="coverage/programtesis$generatePolygonLimas.coverage" NAME="generatePolygonLimas Coverage Results" MODIFIED="1742654191177" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$__main__.coverage" NAME="__main__ Coverage Results" MODIFIED="1750453307420" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$bacacurahhujan.coverage" NAME="bacacurahhujan Coverage Results" MODIFIED="1758972837998" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$ambilgambarsatelit.coverage" NAME="ambilgambarsatelit Coverage Results" MODIFIED="1762862847142" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$bacacurahhujan2.coverage" NAME="bacacurahhujan2 Coverage Results" MODIFIED="1758846753872" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$mainVUEv3.coverage" NAME="mainVUEv3 Coverage Results" MODIFIED="1789567870333" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$main3.coverage" NAME="main3 Coverage Results" MODIFIED="1760527793707" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$maintrame2ver78.coverage" NAME="maintrame2ver78 Coverage Results" MODIFIED="1750435214797" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$bfs3.coverage" NAME="bfs3 Coverage Results" MODIFIED="1760495036244" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$bacacurahhujangabungfile.coverage" NAME="bacacurahhujangabungfile Coverage Results" MODIFIED="1761319009656" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$convertifkepnggambar.coverage" NAME="convertifkepnggambar Coverage Results" MODIFIED="1777114817936" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/lain-lain" />
+    <SUITE FILE_PATH="coverage/programtesis$untitled2.coverage" NAME="untitled2 Coverage Results" MODIFIED="1754132965415" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$plotter.coverage" NAME="plotter Coverage Results" MODIFIED="1779151968325" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$maintrame2.coverage" NAME="maintrame2 Coverage Results" MODIFIED="1778857138514" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$interpolasiLinier.coverage" NAME="interpolasiLinier Coverage Results" MODIFIED="1780079211176" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$bola.coverage" NAME="bola Coverage Results" MODIFIED="1749848325572" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$coba.coverage" NAME="coba Coverage Results" MODIFIED="1743064884295" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$config.coverage" NAME="config Coverage Results" MODIFIED="1784393782617" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$bfs4.coverage" NAME="bfs4 Coverage Results" MODIFIED="1777179160899" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/lain-lain" />
+    <SUITE FILE_PATH="coverage/programtesis$pilih.coverage" NAME="pilih Coverage Results" MODIFIED="1762518230017" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$rationalmethod.coverage" NAME="rationalmethod Coverage Results" MODIFIED="1789567711793" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$bacacurahhujan4.coverage" NAME="bacacurahhujan4 Coverage Results" MODIFIED="1758774443426" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$untitled2__1_.coverage" NAME="untitled2 (1) Coverage Results" MODIFIED="1754008598004" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$bfs10.coverage" NAME="bfs10 Coverage Results" MODIFIED="1777681935184" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/lain-lain" />
+    <SUITE FILE_PATH="coverage/programtesis$watershed.coverage" NAME="watershed Coverage Results" MODIFIED="1784402837346" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$maintrame2ver79.coverage" NAME="maintrame2ver79 Coverage Results" MODIFIED="1750435128569" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$bacacurahhujan3.coverage" NAME="bacacurahhujan3 Coverage Results" MODIFIED="1758773912673" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$curahhujan.coverage" NAME="curahhujan Coverage Results" MODIFIED="1761567210136" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$lakeregion.coverage" NAME="lakeregion Coverage Results" MODIFIED="1762557545210" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$cobates.coverage" NAME="cobates Coverage Results" MODIFIED="1742650837621" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$maintrame2ver96.coverage" NAME="maintrame2ver96 Coverage Results" MODIFIED="1750435012185" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$konverter.coverage" NAME="konverter Coverage Results" MODIFIED="1752028363334" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/modul" />
+    <SUITE FILE_PATH="coverage/programtesis$bfs9.coverage" NAME="bfs9 Coverage Results" MODIFIED="1762557460111" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$maintrame2ver73.coverage" NAME="maintrame2ver73 Coverage Results" MODIFIED="1750435053119" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$mainVUEv2.coverage" NAME="mainVUEv2 Coverage Results" MODIFIED="1780083167049" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/programtesis$main.coverage" NAME="main Coverage Results" MODIFIED="1779433678811" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
