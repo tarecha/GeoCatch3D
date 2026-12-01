@@ -354,17 +354,25 @@ def run_analysis(mulai_analisis, **kwargs):
                             direction=(0, 0, -1))
 
         # Setup Colormap Flow Accumulation (FA)
-        blue_red = LinearSegmentedColormap.from_list('blue_red', ['darkblue',
-        'blue',
-        'deepskyblue',
-        'cyan',
-        'lime',
-        'green',
-        'yellow',
-        'gold',
-        'orange',
+        blue_red = LinearSegmentedColormap.from_list('blue_red', [
+            '#00FFFF',  # Cyan
+            '#00BFFF',  # Deep sky blue
+            '#007FFF',  # Azure blue
+            '#0000FF',  # Blue
+            '#4B00FF',  # Indigo
+            '#8000FF',  # Violet
+            '#BF00FF',  # Purple
+            '#FF00FF',  # Magenta
+            '#FF1493',  # Deep pink
+            '#FF0080',  # Hot pink
 
-        'red'
+            '#FF8000',  # Orange
+            '#FFD700',  # Gold
+            '#FFFF00',  # Yellow
+            '#ADFF2F',  # Green yellow
+            '#00FF00',  # Lime
+            '#00CC66',  # Green
+            '#FF0000',  # Red
         ])
         cmapfa = blue_red(np.linspace(0, 1, 32))
         cmapfa[0] = [1, 1, 1, 1]

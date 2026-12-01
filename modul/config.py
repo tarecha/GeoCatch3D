@@ -63,9 +63,9 @@ percentile = 85
 thresholdojarakutletbedekatan = 2
 threshodwaktuTC_jam = 0.3 # thereshold agar TC kirpich untuk mononobe masuk akal I mm/jam tidak lebih besar dari R24 mm/hari
 thresholdwatershedinteractive = 100
-snap_dist = 3
+snap_dist = 5
 thresholdminextractstreamshulu = 50
-koefisiencolormapinteraktif = 0.6
+koefisiencolormapinteraktif = 0.9
 koefisien = 0.3
 curahhujan = 5
 
