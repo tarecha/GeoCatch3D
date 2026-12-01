@@ -363,7 +363,6 @@ def run_analysis(mulai_analisis, **kwargs):
             '#8000FF',  # Violet
             '#BF00FF',  # Purple
             '#FF00FF',  # Magenta
-            '#FF1493',  # Deep pink
             '#FF0080',  # Hot pink
             '#FF8000',  # Orange
             '#FFD700',  # Gold
